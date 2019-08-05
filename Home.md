@@ -1,1 +1,1 @@
-Welcome to the w-ui wiki!
+用于简化小程序开发
